@@ -1,0 +1,26 @@
+{
+  "strategy_name": "RetourBollinger",
+  "params": {
+    "roi": {
+      "0": 0.1
+    },
+    "stoploss": {
+      "stoploss": -0.08
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 8
+    },
+    "buy": {
+      "ecart": 3.0,
+      "rsi_achat": 20
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-10-25 10:18:15.337320+00:00"
+}

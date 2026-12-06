@@ -1,0 +1,66 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "role",
+  "synthese",
+  "par_paire",
+  "signaux_suspects"
+ ],
+ "properties": {
+  "role": {
+   "type": "string",
+   "maxLength": 40
+  },
+  "synthese": {
+   "type": "string",
+   "maxLength": 600
+  },
+  "par_paire": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 8,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "paire",
+     "signal",
+     "force",
+     "raison"
+    ],
+    "properties": {
+     "paire": {
+      "type": "string",
+      "pattern": "[A-Z0-9]{2,10}/USDT"
+     },
+     "signal": {
+      "type": "string",
+      "enum": [
+       "haussier",
+       "baissier",
+       "neutre"
+      ]
+     },
+     "force": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+     },
+     "raison": {
+      "type": "string",
+      "maxLength": 300
+     }
+    }
+   }
+  },
+  "signaux_suspects": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "string",
+    "maxLength": 300
+   }
+  }
+ }
+}

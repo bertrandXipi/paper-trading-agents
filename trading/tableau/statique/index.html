@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pupitre des bots</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body data-page="accueil">
+<div class="page">
+  <header class="pupitre">
+    <div>
+      <h1>Pupitre des bots</h1>
+      <nav aria-label="Pages">
+        <a href="/" aria-current="page">Bots</a>
+        <a href="/debats">Débats des agents</a>
+      </nav>
+    </div>
+    <div class="voyants">
+      <span class="pastille ok" id="verrou-badge">Réel : …</span>
+      <div class="arret">
+        <button type="button" class="arret-bouton" id="arret-bouton" aria-controls="arret-confirmation">
+          <span>Arrêt d'urgence</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div id="etat-arret" aria-live="assertive"></div>
+  <section class="confirmation" id="arret-confirmation" hidden aria-labelledby="arret-titre">
+    <p id="arret-titre"><strong>Arrêter tous les bots ?</strong> L'arrêt d'urgence est posé (plus aucune proposition
+      acceptée, aucun débat ne démarre) et les conteneurs des bots sont arrêtés. La levée se fait en ligne de commande.</p>
+    <div class="actions">
+      <button type="button" class="btn danger" id="arret-confirmer">Oui, tout arrêter</button>
+      <button type="button" class="btn" id="arret-annuler">Annuler</button>
+    </div>
+  </section>
+  <p class="note" id="arret-statut" aria-live="polite"></p>
+  <p class="bandeau-fictif"><strong>Argent fictif uniquement.</strong> Les décisions des agents IA ne sont pas
+    validées statistiquement : leurs débats ne peuvent pas être rejoués sur l'historique (walk-forward).
+    Le passage en réel reste verrouillé tant qu'une stratégie ne remplit pas les 5 critères et sans accord de Bertrand.</p>
+  <section class="verrou" id="verrou-detail" aria-live="polite"></section>
+  <h2 class="section-titre">Bots en argent fictif</h2>
+  <div class="bots" id="bots"><p class="vide">Chargement des bots…</p></div>
+  <h2 class="section-titre">Derniers débats des agents</h2>
+  <div id="debats-recents"><p class="vide">Chargement…</p></div>
+</div>
+</body>
+</html>

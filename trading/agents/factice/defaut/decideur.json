@@ -1,0 +1,6 @@
+{
+ "action": "acheter",
+ "paire": "BTC/USDT",
+ "mise_usdt": 10,
+ "justification": "Entrée réduite sur BTC, la paire la plus résistante, avec l'accord du gestionnaire de risque."
+}

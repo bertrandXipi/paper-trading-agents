@@ -1,0 +1,14 @@
+{
+ "date": "2026-10-25T09:56+00:00",
+ "capital": 1000,
+ "cours": {
+  "BTC/USDT": 80336.26,
+  "ETH/USDT": 2328.22,
+  "SOL/USDT": 100.96,
+  "BNB/USDT": 737.38,
+  "XRP/USDT": 1.2942,
+  "ADA/USDT": 0.2039,
+  "LINK/USDT": 11.326,
+  "AVAX/USDT": 8.807
+ }
+}

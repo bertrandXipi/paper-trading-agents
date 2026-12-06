@@ -1,0 +1,33 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "action",
+  "paire",
+  "mise_usdt",
+  "justification"
+ ],
+ "properties": {
+  "action": {
+   "type": "string",
+   "enum": [
+    "acheter",
+    "vendre",
+    "abstention"
+   ]
+  },
+  "paire": {
+   "type": "string",
+   "pattern": "[A-Z0-9]{2,10}/USDT"
+  },
+  "mise_usdt": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1000
+  },
+  "justification": {
+   "type": "string",
+   "maxLength": 1500
+  }
+ }
+}

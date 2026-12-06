@@ -1,0 +1,26 @@
+{
+  "strategy_name": "CroisementEma",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.1
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 8
+    },
+    "buy": {
+      "ema_lente": 50,
+      "ema_rapide": 20
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-10-25 11:40:01.251983+00:00"
+}

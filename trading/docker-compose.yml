@@ -1,0 +1,15 @@
+# Bot freqtrade en argent fictif. Image épinglée par empreinte (freqtrade 2026.9).
+# Aucun port publié, aucune clé : le conteneur ne fait que lire les cours publics.
+services:
+  freqtrade:
+    image: freqtradeorg/freqtrade@sha256:9d67afb8eb5f4e1210f4fb067efcbd5e005bd4f1c27f6f3888b8b9fc7f9b5199
+    container_name: freqtrade-fictif
+    restart: unless-stopped
+    volumes:
+      - ./user_data:/freqtrade/user_data
+    command: >
+      trade
+      --config /freqtrade/user_data/config.json
+      --strategy TendanceRsi
+      --db-url sqlite:////freqtrade/user_data/tradesv3.dryrun.sqlite
+      --logfile /freqtrade/user_data/logs/freqtrade.log

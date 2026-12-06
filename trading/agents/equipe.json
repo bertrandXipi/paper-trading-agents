@@ -1,0 +1,80 @@
+{
+ "description": "Ordre du débat : chaque rôle voit les messages des rôles précédents (clé « debat »). Ajouter un rôle = une entrée + un prompt + un schéma.",
+ "bot": "agents",
+ "roles": [
+  {
+   "role": "analyste_tendance",
+   "prompt": "analyste_tendance.md",
+   "schema": "analyse.json",
+   "voit": [
+    "marche"
+   ]
+  },
+  {
+   "role": "analyste_volatilite",
+   "prompt": "analyste_volatilite.md",
+   "schema": "analyse.json",
+   "voit": [
+    "marche"
+   ]
+  },
+  {
+   "role": "haussier",
+   "prompt": "haussier.md",
+   "schema": "these.json",
+   "voit": [
+    "marche",
+    "debat"
+   ]
+  },
+  {
+   "role": "baissier",
+   "prompt": "baissier.md",
+   "schema": "these.json",
+   "voit": [
+    "marche",
+    "debat"
+   ]
+  },
+  {
+   "role": "haussier_replique",
+   "prompt": "haussier_replique.md",
+   "schema": "replique.json",
+   "voit": [
+    "marche",
+    "debat"
+   ]
+  },
+  {
+   "role": "baissier_replique",
+   "prompt": "baissier_replique.md",
+   "schema": "replique.json",
+   "voit": [
+    "marche",
+    "debat"
+   ]
+  },
+  {
+   "role": "risque",
+   "prompt": "risque.md",
+   "schema": "risque.json",
+   "voit": [
+    "marche",
+    "debat",
+    "bots",
+    "regles"
+   ]
+  },
+  {
+   "role": "decideur",
+   "prompt": "decideur.md",
+   "schema": "decision.json",
+   "voit": [
+    "marche",
+    "debat",
+    "bots",
+    "regles"
+   ]
+  }
+ ]
+}

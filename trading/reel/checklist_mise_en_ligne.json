@@ -1,0 +1,11 @@
+{
+ "description": "Porte de mise en ligne du bot réel : chaque point doit être coché (true) avec sa preuve avant que le verrou s'ouvre. Rien n'est coché tant qu'aucune stratégie ne passe les 5 critères.",
+ "points": {
+  "diff_montre_a_bertrand": {"fait": false, "preuve": ""},
+  "sauvegarde_existant": {"fait": false, "preuve": ""},
+  "rollback_ecrit_et_teste": {"fait": false, "preuve": ""},
+  "controle_apres_coup_prevu": {"fait": false, "preuve": ""},
+  "cle_trade_only_sans_retrait_limitee_ip": {"fait": false, "preuve": ""},
+  "agrement_mica_plateforme_verifie": {"fait": false, "preuve": ""}
+ }
+}

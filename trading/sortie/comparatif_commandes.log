@@ -1,0 +1,50 @@
+
+=== 2026-10-25 11:10:12 comparer.py 
+2026-10-25 11:10:12  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20241025-20260425 --export trades
+2026-10-25 11:10:24  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20260425-20261025 --export trades
+2026-10-25 11:10:34  hyperopt --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20241025-20260425 --hyperopt-loss SharpeHyperOptLoss --spaces buy sell --epochs 150 --random-state 42 -j 4
+
+=== 2026-10-25 11:11:22 comparer.py 
+2026-10-25 11:11:22  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20241025-20260425 --export trades
+2026-10-25 11:11:33  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20260425-20261025 --export trades
+2026-10-25 11:11:43  hyperopt --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20241025-20260425 --hyperopt-loss SharpeHyperOptLoss --spaces buy sell --epochs 150 --random-state 42 -j 4
+
+=== 2026-10-25 11:12:05 comparer.py 
+2026-10-25 11:12:05  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20241025-20260425 --export trades
+2026-10-25 11:12:19  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20260425-20261025 --export trades
+2026-10-25 11:12:28  hyperopt --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20241025-20260425 --hyperopt-loss SharpeHyperOptLoss --spaces buy --epochs 150 --random-state 42 -j 4
+2026-10-25 11:13:45  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20241025-20260425 --export trades
+2026-10-25 11:13:59  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20260425-20261025 --export trades
+2026-10-25 11:14:08  hyperopt --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20241025-20260425 --hyperopt-loss SharpeHyperOptLoss --spaces buy sell --epochs 150 --random-state 42 -j 4
+2026-10-25 11:15:10  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20241025-20260425 --export trades
+2026-10-25 11:15:21  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20260425-20261025 --export trades
+2026-10-25 11:15:29  hyperopt --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20241025-20260425 --hyperopt-loss SharpeHyperOptLoss --spaces buy --epochs 150 --random-state 42 -j 4
+2026-10-25 11:18:20  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20241025-20260425 --export trades
+2026-10-25 11:18:30  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20260425-20261025 --export trades
+2026-10-25 11:18:39  hyperopt --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20241025-20260425 --hyperopt-loss SharpeHyperOptLoss --spaces buy sell --epochs 150 --random-state 42 -j 4
+2026-10-25 11:19:22  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20241025-20260425 --export trades
+2026-10-25 11:19:32  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20260425-20261025 --export trades
+
+=== 2026-10-25 11:20:04 comparer.py --sans-reglage
+2026-10-25 11:20:04  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20241025-20260425 --export trades
+2026-10-25 11:20:14  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20260425-20261025 --export trades
+2026-10-25 11:20:22  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20241025-20260425 --export trades
+2026-10-25 11:20:32  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20260425-20261025 --export trades
+2026-10-25 11:20:40  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20241025-20260425 --export trades
+2026-10-25 11:20:49  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20260425-20261025 --export trades
+2026-10-25 11:20:57  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20241025-20260425 --export trades
+2026-10-25 11:21:05  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20260425-20261025 --export trades
+2026-10-25 11:21:12  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20241025-20260425 --export trades
+2026-10-25 11:21:22  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20260425-20261025 --export trades
+
+=== 2026-10-25 11:31:53 comparer.py --sans-reglage
+2026-10-25 11:31:53  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20241025-20260425 --export trades
+2026-10-25 11:32:08  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy TendanceRsi --timerange 20260425-20261025 --export trades
+2026-10-25 11:32:17  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20241025-20260425 --export trades
+2026-10-25 11:32:29  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CroisementEma --timerange 20260425-20261025 --export trades
+2026-10-25 11:32:41  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20241025-20260425 --export trades
+2026-10-25 11:32:52  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy CassureDonchian --timerange 20260425-20261025 --export trades
+2026-10-25 11:33:00  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20241025-20260425 --export trades
+2026-10-25 11:33:10  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy RetourBollinger --timerange 20260425-20261025 --export trades
+2026-10-25 11:33:19  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20241025-20260425 --export trades
+2026-10-25 11:33:30  backtesting --config /freqtrade/user_data/config.json --config /freqtrade/user_data/config-comparatif.json --strategy FiltreTendance --timerange 20260425-20261025 --export trades

@@ -1,0 +1,183 @@
+/* Pupitre des bots — tableau de bord local, argent fictif.
+   Mise en page : bandeau de commande en haut (état, verrou, arrêt), puis une colonne de bots en cartes
+   empilées, chiffres alignés en chasse fixe. Inspiration : pupitre de commande ferroviaire —
+   ardoise bleutée, voyants, et un seul élément très visible : l'arrêt d'urgence rouge sur jaune. */
+:root {
+  --fond: #eef1f4;
+  --surface: #ffffff;
+  --encre: #17212b;
+  --encre-douce: #4d5b69;
+  --trait: #c9d1da;
+  --accent: #1f5f8b;
+  --gain: #146c43;
+  --perte: #b42318;
+  --veille: #8a6100;
+  --arret-fond: #ffd43b;
+  --arret-bouton: #c92a2a;
+  --arret-texte: #ffffff;
+  --voile: rgba(23, 33, 43, 0.04);
+  --titre: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif;
+  --texte: -apple-system, "Segoe UI", system-ui, sans-serif;
+  --chiffres: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --r: 6px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --fond: #11171d; --surface: #182129; --encre: #e4eaf0; --encre-douce: #9aa8b6; --trait: #2c3a47;
+    --accent: #6cb0e0; --gain: #4cc38a; --perte: #ff7b72; --veille: #e3b341; --arret-fond: #e8b923;
+    --arret-bouton: #e03131; --arret-texte: #ffffff; --voile: rgba(228, 234, 240, 0.05); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --fond: #11171d; --surface: #182129; --encre: #e4eaf0; --encre-douce: #9aa8b6; --trait: #2c3a47;
+  --accent: #6cb0e0; --gain: #4cc38a; --perte: #ff7b72; --veille: #e3b341; --arret-fond: #e8b923;
+  --arret-bouton: #e03131; --arret-texte: #ffffff; --voile: rgba(228, 234, 240, 0.05); color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--fond); color: var(--encre);
+  font: 15px/1.5 var(--texte);
+}
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 2px;
+}
+.page {
+  max-width: 1180px; margin: 0 auto;
+  padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px;
+}
+.page > *, .bots > *, .messages > * { min-width: 0; }
+
+/* Bandeau de commande */
+.pupitre {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
+  justify-content: space-between;
+}
+.pupitre h1 {
+  margin: 0; font: 600 1.45rem/1.2 var(--titre); letter-spacing: 0.01em; text-wrap: balance;
+}
+.pupitre nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.95rem; }
+.pupitre nav a[aria-current="page"] { color: var(--encre); font-weight: 600; text-decoration: none; }
+.voyants { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+.pastille {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  border: 1px solid var(--trait); background: var(--surface); font-size: 0.82rem; white-space: nowrap;
+}
+.pastille::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--encre-douce); flex: none;
+}
+.pastille.ok::before { background: var(--gain); }
+.pastille.alerte::before { background: var(--perte); }
+.pastille.veille::before { background: var(--veille); }
+
+.bandeau-fictif {
+  margin: 0; padding: 10px 14px; border: 1px solid var(--trait); border-radius: var(--r);
+  background: var(--voile); color: var(--encre-douce); font-size: 0.9rem;
+}
+.bandeau-fictif strong { color: var(--encre); }
+
+/* Arrêt d'urgence : bouton rond rouge sur couronne jaune, comme un vrai coup-de-poing */
+.arret { display: flex; align-items: center; gap: 12px; }
+.arret-bouton {
+  appearance: none; cursor: pointer; border: 0; border-radius: 999px;
+  padding: 6px; background: var(--arret-fond);
+}
+.arret-bouton span {
+  display: block; padding: 9px 16px; border-radius: 999px; background: var(--arret-bouton);
+  color: var(--arret-texte); font: 700 0.85rem/1 var(--titre); letter-spacing: 0.08em; text-transform: uppercase;
+}
+.arret-bouton:hover span { filter: brightness(1.08); }
+.arret-bouton:disabled { cursor: not-allowed; opacity: 0.6; }
+.confirmation {
+  display: grid; gap: 10px; padding: 14px; border: 1px solid var(--perte); border-radius: var(--r);
+  background: var(--surface);
+}
+.confirmation p { margin: 0; }
+.confirmation .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  appearance: none; cursor: pointer; border: 1px solid var(--trait); border-radius: var(--r);
+  background: var(--surface); color: var(--encre); padding: 7px 14px; font: 600 0.9rem/1.2 var(--texte);
+}
+.btn.danger { background: var(--arret-bouton); border-color: var(--arret-bouton); color: var(--arret-texte); }
+.alerte-active {
+  margin: 0; padding: 12px 16px; border-radius: var(--r); background: var(--arret-bouton);
+  color: var(--arret-texte); font: 700 1rem/1.3 var(--titre); letter-spacing: 0.04em;
+}
+.alerte-active small { display: block; font: 400 0.85rem/1.4 var(--texte); letter-spacing: 0; }
+
+/* Verrou du réel */
+.verrou {
+  display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--trait); border-radius: var(--r);
+  background: var(--surface);
+}
+.verrou h2 { margin: 0; font: 600 1rem/1.3 var(--titre); }
+.verrou ul { margin: 0; padding-left: 1.2em; color: var(--encre-douce); font-size: 0.9rem; }
+
+/* Bots */
+.section-titre { margin: 0; font: 600 1.1rem/1.3 var(--titre); }
+.bots { display: grid; gap: 16px; }
+.bot {
+  display: grid; gap: 14px; padding: 16px; border: 1px solid var(--trait); border-radius: var(--r);
+  background: var(--surface); min-width: 0;
+}
+.bot-tete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.bot-tete h3 { margin: 0; font: 600 1.05rem/1.3 var(--titre); }
+.bot-tete .sous { color: var(--encre-douce); font-size: 0.88rem; }
+.bot-tete .etiquettes { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.mesures {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px 20px; margin: 0;
+}
+.mesures div { min-width: 0; }
+.mesures dt { color: var(--encre-douce); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.mesures dd { margin: 2px 0 0; font: 600 1.15rem/1.3 var(--chiffres); font-variant-numeric: tabular-nums; }
+.gain { color: var(--gain); }
+.perte { color: var(--perte); }
+.note { margin: 0; color: var(--encre-douce); font-size: 0.85rem; }
+
+.tableau { overflow-x: auto; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--trait); text-align: left; white-space: nowrap; }
+th { color: var(--encre-douce); font-weight: 600; font-size: 0.8rem; }
+td.n, th.n { text-align: right; font-family: var(--chiffres); font-variant-numeric: tabular-nums; }
+.vide { margin: 0; color: var(--encre-douce); font-size: 0.88rem; font-style: italic; }
+
+/* Débats */
+.debat-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--encre-douce); font-size: 0.9rem; }
+.messages { display: grid; gap: 12px; }
+.message {
+  display: grid; gap: 8px; padding: 14px; border: 1px solid var(--trait); border-radius: var(--r);
+  background: var(--surface); min-width: 0;
+}
+.message h3 { margin: 0; display: flex; align-items: center; gap: 8px; font: 600 0.98rem/1.3 var(--titre); }
+.role-puce { width: 10px; height: 10px; border-radius: 2px; flex: none; background: var(--encre-douce); }
+.role-analyste .role-puce { background: var(--accent); }
+.role-haussier .role-puce { background: var(--gain); }
+.role-baissier .role-puce { background: var(--perte); }
+.role-risque .role-puce { background: var(--veille); }
+.role-decideur .role-puce { background: var(--encre); }
+.message dl { margin: 0; display: grid; gap: 6px; }
+.message dt { color: var(--encre-douce); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.message dd { margin: 0; overflow-wrap: anywhere; }
+.message ul { margin: 0; padding-left: 1.2em; }
+.decision { display: grid; gap: 8px; padding: 14px; border: 1px solid var(--trait); border-radius: var(--r); background: var(--surface); }
+.decision h2 { margin: 0; font: 600 1.05rem/1.3 var(--titre); }
+
+.erreur { margin: 0; padding: 10px 14px; border: 1px solid var(--perte); border-radius: var(--r); color: var(--perte); background: var(--surface); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .arret-bouton span { transition: filter 120ms ease; }
+}
+@media (max-width: 520px) {
+  .pupitre h1 { font-size: 1.2rem; }
+  .mesures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

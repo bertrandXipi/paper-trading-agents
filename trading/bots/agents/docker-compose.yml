@@ -1,0 +1,20 @@
+# 3e bot en argent fictif : « agents ». Aucun signal propre : il n'applique que les propositions
+# acceptées par le contrôle (boîte aux lettres). Projet compose distinct, aucun port, aucune clé.
+# Journal du contrôle et état d'arrêt montés en lecture seule : le bot ne peut pas les modifier.
+name: trading-agents
+services:
+  freqtrade:
+    image: freqtradeorg/freqtrade@sha256:9d67afb8eb5f4e1210f4fb067efcbd5e005bd4f1c27f6f3888b8b9fc7f9b5199
+    container_name: freqtrade-agents
+    restart: unless-stopped
+    volumes:
+      - ./user_data:/freqtrade/user_data
+      - ./strategies:/freqtrade/user_data/strategies:ro
+      - ../../sortie/agents:/freqtrade/user_data/journaux:ro
+      - ../../etat:/freqtrade/user_data/etat:ro
+    command: >
+      trade
+      --config /freqtrade/user_data/config.json
+      --strategy ApplicationAgents
+      --db-url sqlite:////freqtrade/user_data/tradesv3.dryrun.sqlite
+      --logfile /freqtrade/user_data/logs/freqtrade.log

@@ -1,0 +1,6 @@
+{
+ "action": "acheter",
+ "paire": "BNB/USDT",
+ "mise_usdt": 10,
+ "justification": "Essai de bout en bout : entrée réduite sur BNB/USDT."
+}

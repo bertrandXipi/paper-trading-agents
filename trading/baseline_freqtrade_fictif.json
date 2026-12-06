@@ -1,0 +1,21 @@
+{
+ "fige_le": "2026-10-26T07:11:54+00:00",
+ "conteneur": "freqtrade-fictif",
+ "id": "1e035a6d004ca4c7d701258648bc7a59daa7863d85eb003e1c6c1bd1b8b9e8ca",
+ "image": "sha256:9d67afb8eb5f4e1210f4fb067efcbd5e005bd4f1c27f6f3888b8b9fc7f9b5199",
+ "image_ref": "freqtradeorg/freqtrade@sha256:9d67afb8eb5f4e1210f4fb067efcbd5e005bd4f1c27f6f3888b8b9fc7f9b5199",
+ "started_at": "2026-10-26T11:26:32.887807293Z",
+ "restart_count": 0,
+ "sha256": {
+  "trading/user_data/config.json": "58fd77a4f7d7133b21d08d14bec0fe69a15763ecbf5a9294edd77983f5e0f8c1",
+  "trading/docker-compose.yml": "28c1b475272f32cc88ee12ff5804aaa8d6f36c8399c62fa54437c5e2eb082964"
+ },
+ "historique": [
+  {
+   "date": "2026-10-26T11:27:00+00:00",
+   "ancien_started_at": "2026-10-25T09:56:01.986408836Z",
+   "ancien_restart_count": 0,
+   "motif": "Docker Desktop arrêté vers 08:32 UTC (Mac à court de mémoire, conteneurs tués code 137), relancé à la main ; même conteneur, même image, même config"
+  }
+ ]
+}

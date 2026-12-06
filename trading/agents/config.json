@@ -1,0 +1,14 @@
+{
+ "moteur": "claude",
+ "modele": null,
+ "timeout_appel_s": 240,
+ "max_appels_par_execution": 12,
+ "max_duree_execution_s": 1200,
+ "factice": {"dossier": "factice/defaut"},
+ "donnees_autorisees": ["marche", "bots", "debat", "regles", "proposition"],
+ "environnement_transmis": [
+  "PATH", "HOME", "USER", "LANG", "LC_ALL", "TMPDIR",
+  "ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY", "ANTHROPIC_MODEL",
+  "ANTHROPIC_DEFAULT_OPUS_MODEL", "ANTHROPIC_DEFAULT_SONNET_MODEL", "ANTHROPIC_DEFAULT_HAIKU_MODEL"
+ ]
+}

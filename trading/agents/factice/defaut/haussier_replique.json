@@ -1,0 +1,10 @@
+{
+ "role": "haussier_replique",
+ "refutations": [
+  "L'argument baissier vise ETH, pas BTC."
+ ],
+ "concessions": [
+  "Le volume faible rend le signal fragile."
+ ],
+ "maintient": true
+}

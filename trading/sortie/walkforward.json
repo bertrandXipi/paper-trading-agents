@@ -1,0 +1,307 @@
+{
+ "genere": "2026-10-25T11:54+00:00",
+ "detention": {
+  "resultat": -4.571536429569667,
+  "cagr": -0.9675107583537845,
+  "perte_max": 76.0516111447785,
+  "calmar": -0.012721765440471029
+ },
+ "detention_par_fenetre": {
+  "2022-01": -68.21697295915506,
+  "2022-07": -20.52720433813253,
+  "2023-01": 40.53313291937446,
+  "2023-07": 125.0850377166525,
+  "2024-01": 17.407822869019984,
+  "2024-07": 75.89753595815563,
+  "2025-01": -18.91400498145266,
+  "2025-07": -10.81904895309853,
+  "2026-01": -43.391178662146324,
+  "2026-07": 41.27976887514495
+ },
+ "strategies": [
+  {
+   "strategie": "CassureDonchian",
+   "resultat": 7.376704200803008,
+   "cagr": 1.4897820279747398,
+   "perte_max": 48.21576462579454,
+   "calmar": 0.03089823503862332,
+   "trades": 1634,
+   "fenetres_positives": 5,
+   "sans_top3": -31.873196266185055,
+   "proba_bootstrap": 0.8477,
+   "par_fenetre": {
+    "2022-01": {
+     "resultat": -31.75248076,
+     "trades": 394,
+     "detention": -68.21697295915506
+    },
+    "2022-07": {
+     "resultat": -21.404775209999997,
+     "trades": 95,
+     "detention": -20.52720433813253
+    },
+    "2023-01": {
+     "resultat": 10.415567585999996,
+     "trades": 60,
+     "detention": 40.53313291937446
+    },
+    "2023-07": {
+     "resultat": 94.422565582,
+     "trades": 71,
+     "detention": 125.0850377166525
+    },
+    "2024-01": {
+     "resultat": -22.038405856999997,
+     "trades": 257,
+     "detention": 17.407822869019984
+    },
+    "2024-07": {
+     "resultat": 41.797551772000006,
+     "trades": 171,
+     "detention": 75.89753595815563
+    },
+    "2025-01": {
+     "resultat": -20.467870614,
+     "trades": 192,
+     "detention": -18.91400498145266
+    },
+    "2025-07": {
+     "resultat": 4.538857173999998,
+     "trades": 222,
+     "detention": -10.81904895309853
+    },
+    "2026-01": {
+     "resultat": -12.767150898,
+     "trades": 112,
+     "detention": -43.391178662146324
+    },
+    "2026-07": {
+     "resultat": 15.594768208000001,
+     "trades": 60,
+     "detention": 41.27976887514495
+    }
+   },
+   "criteres": {
+    "1_resultat_positif": true,
+    "2_calmar_superieur_detention": true,
+    "3_au_moins_6_fenetres_positives": false,
+    "4_bootstrap_90pct": false,
+    "5_positif_sans_3_meilleurs_trades": false
+   },
+   "gagnante": false
+  },
+  {
+   "strategie": "CassureRegime",
+   "resultat": 98.41479683095477,
+   "cagr": 15.299721270908151,
+   "perte_max": 31.97781598736298,
+   "calmar": 0.47844797396277183,
+   "trades": 860,
+   "fenetres_positives": 4,
+   "sans_top3": 25.297017174821956,
+   "proba_bootstrap": 0.9901,
+   "par_fenetre": {
+    "2022-01": {
+     "resultat": -3.8697963159999995,
+     "trades": 42,
+     "detention": -68.21697295915506
+    },
+    "2022-07": {
+     "resultat": -18.926397601,
+     "trades": 72,
+     "detention": -20.52720433813253
+    },
+    "2023-01": {
+     "resultat": -1.5872797259999996,
+     "trades": 57,
+     "detention": 40.53313291937446
+    },
+    "2023-07": {
+     "resultat": 101.95096791700003,
+     "trades": 49,
+     "detention": 125.0850377166525
+    },
+    "2024-01": {
+     "resultat": -1.2369586640000014,
+     "trades": 165,
+     "detention": 17.407822869019984
+    },
+    "2024-07": {
+     "resultat": 25.645116287000008,
+     "trades": 136,
+     "detention": 75.89753595815563
+    },
+    "2025-01": {
+     "resultat": -18.646670754,
+     "trades": 137,
+     "detention": -18.91400498145266
+    },
+    "2025-07": {
+     "resultat": 13.060343083000003,
+     "trades": 127,
+     "detention": -10.81904895309853
+    },
+    "2026-01": {
+     "resultat": -3.0634369169999993,
+     "trades": 32,
+     "detention": -43.391178662146324
+    },
+    "2026-07": {
+     "resultat": 15.353009186,
+     "trades": 43,
+     "detention": 41.27976887514495
+    }
+   },
+   "criteres": {
+    "1_resultat_positif": true,
+    "2_calmar_superieur_detention": true,
+    "3_au_moins_6_fenetres_positives": false,
+    "4_bootstrap_90pct": true,
+    "5_positif_sans_3_meilleurs_trades": true
+   },
+   "gagnante": false
+  },
+  {
+   "strategie": "CroisementEma",
+   "resultat": 26.62280249284383,
+   "cagr": 5.026610119404951,
+   "perte_max": 57.101333364983105,
+   "calmar": 0.08802964524971102,
+   "trades": 2773,
+   "fenetres_positives": 4,
+   "sans_top3": -9.639255917582068,
+   "proba_bootstrap": 0.9016,
+   "par_fenetre": {
+    "2022-01": {
+     "resultat": -35.018275767,
+     "trades": 494,
+     "detention": -68.21697295915506
+    },
+    "2022-07": {
+     "resultat": -9.985605765999999,
+     "trades": 179,
+     "detention": -20.52720433813253
+    },
+    "2023-01": {
+     "resultat": 24.880810527999998,
+     "trades": 147,
+     "detention": 40.53313291937446
+    },
+    "2023-07": {
+     "resultat": 56.481996693,
+     "trades": 336,
+     "detention": 125.0850377166525
+    },
+    "2024-01": {
+     "resultat": -0.40081349900000307,
+     "trades": 420,
+     "detention": 17.407822869019984
+    },
+    "2024-07": {
+     "resultat": 74.486436768,
+     "trades": 369,
+     "detention": 75.89753595815563
+    },
+    "2025-01": {
+     "resultat": -19.195979791,
+     "trades": 349,
+     "detention": -18.91400498145266
+    },
+    "2025-07": {
+     "resultat": -16.13477006400001,
+     "trades": 352,
+     "detention": -10.81904895309853
+    },
+    "2026-01": {
+     "resultat": -19.652986614,
+     "trades": 74,
+     "detention": -43.391178662146324
+    },
+    "2026-07": {
+     "resultat": 16.320467362000002,
+     "trades": 53,
+     "detention": 41.27976887514495
+    }
+   },
+   "criteres": {
+    "1_resultat_positif": true,
+    "2_calmar_superieur_detention": true,
+    "3_au_moins_6_fenetres_positives": false,
+    "4_bootstrap_90pct": true,
+    "5_positif_sans_3_meilleurs_trades": false
+   },
+   "gagnante": false
+  },
+  {
+   "strategie": "FiltreTendance",
+   "resultat": 101.8698708420612,
+   "cagr": 15.714034214038408,
+   "perte_max": 52.66761656491605,
+   "calmar": 0.29836235696502234,
+   "trades": 2359,
+   "fenetres_positives": 5,
+   "sans_top3": 19.907706090190878,
+   "proba_bootstrap": 0.9857,
+   "par_fenetre": {
+    "2022-01": {
+     "resultat": -3.406971295,
+     "trades": 230,
+     "detention": -68.21697295915506
+    },
+    "2022-07": {
+     "resultat": -17.271719304999998,
+     "trades": 355,
+     "detention": -20.52720433813253
+    },
+    "2023-01": {
+     "resultat": 20.959507504000005,
+     "trades": 77,
+     "detention": 40.53313291937446
+    },
+    "2023-07": {
+     "resultat": 79.479143304,
+     "trades": 264,
+     "detention": 125.0850377166525
+    },
+    "2024-01": {
+     "resultat": 2.562946427,
+     "trades": 279,
+     "detention": 17.407822869019984
+    },
+    "2024-07": {
+     "resultat": 61.31598654800001,
+     "trades": 263,
+     "detention": 75.89753595815563
+    },
+    "2025-01": {
+     "resultat": -23.70429035,
+     "trades": 389,
+     "detention": -18.91400498145266
+    },
+    "2025-07": {
+     "resultat": -6.680433979999996,
+     "trades": 399,
+     "detention": -10.81904895309853
+    },
+    "2026-01": {
+     "resultat": -19.774517345,
+     "trades": 50,
+     "detention": -43.391178662146324
+    },
+    "2026-07": {
+     "resultat": 22.498470454,
+     "trades": 53,
+     "detention": 41.27976887514495
+    }
+   },
+   "criteres": {
+    "1_resultat_positif": true,
+    "2_calmar_superieur_detention": true,
+    "3_au_moins_6_fenetres_positives": false,
+    "4_bootstrap_90pct": true,
+    "5_positif_sans_3_meilleurs_trades": true
+   },
+   "gagnante": false
+  }
+ ]
+}

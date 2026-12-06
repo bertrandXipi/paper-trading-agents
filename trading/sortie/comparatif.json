@@ -1,0 +1,142 @@
+[
+ {
+  "strategie": "TendanceRsi",
+  "parametres": "défaut du code",
+  "reglage": {
+   "resultat": -36.707859031,
+   "detention": 2.4711817618994956,
+   "perte_max": 45.487060148416944,
+   "trades": 549,
+   "gagnants": 354,
+   "profit_factor": 0.69151942453636,
+   "debut": "2024-10-25",
+   "fin": "2026-04-25",
+   "fichier": "backtest-result-2026-10-25_10-20-12.zip"
+  },
+  "test": {
+   "resultat": 2.3098026640000007,
+   "detention": 4.512320577411135,
+   "perte_max": 7.090148965378032,
+   "trades": 187,
+   "gagnants": 142,
+   "profit_factor": 1.0921664209786035,
+   "debut": "2026-04-25",
+   "fin": "2026-10-25",
+   "fichier": "backtest-result-2026-10-25_10-20-20.zip"
+  },
+  "verdict": "écartée",
+  "raison": "pas mieux que la détention"
+ },
+ {
+  "strategie": "CroisementEma",
+  "parametres": "ema_lente=200, ema_rapide=20",
+  "reglage": {
+   "resultat": -1.2285594950000132,
+   "detention": 2.4711817618994956,
+   "perte_max": 48.40383720978231,
+   "trades": 515,
+   "gagnants": 106,
+   "profit_factor": 0.9946514472337056,
+   "debut": "2024-10-25",
+   "fin": "2026-04-25",
+   "fichier": "backtest-result-2026-10-25_10-20-30.zip"
+  },
+  "test": {
+   "resultat": 7.301460051000001,
+   "detention": 4.512320577411135,
+   "perte_max": 12.421828524,
+   "trades": 171,
+   "gagnants": 38,
+   "profit_factor": 1.2062125974667133,
+   "debut": "2026-04-25",
+   "fin": "2026-10-25",
+   "fichier": "backtest-result-2026-10-25_10-20-39.zip"
+  },
+  "verdict": "retenue",
+  "raison": ""
+ },
+ {
+  "strategie": "CassureDonchian",
+  "parametres": "entree=168, sortie=24",
+  "reglage": {
+   "resultat": 33.68243973100001,
+   "detention": 2.4711817618994956,
+   "perte_max": 20.727151553569144,
+   "trades": 311,
+   "gagnants": 119,
+   "profit_factor": 1.2863225502097477,
+   "debut": "2024-10-25",
+   "fin": "2026-04-25",
+   "fichier": "backtest-result-2026-10-25_10-20-47.zip"
+  },
+  "test": {
+   "resultat": 14.947744881999997,
+   "detention": 4.512320577411135,
+   "perte_max": 4.8649486464867,
+   "trades": 106,
+   "gagnants": 40,
+   "profit_factor": 1.692258005913448,
+   "debut": "2026-04-25",
+   "fin": "2026-10-25",
+   "fichier": "backtest-result-2026-10-25_10-20-55.zip"
+  },
+  "verdict": "retenue",
+  "raison": ""
+ },
+ {
+  "strategie": "RetourBollinger",
+  "parametres": "ecart=3.0, rsi_achat=20",
+  "reglage": {
+   "resultat": -8.992405476000002,
+   "detention": 2.4711817618994956,
+   "perte_max": 12.273629816999994,
+   "trades": 70,
+   "gagnants": 31,
+   "profit_factor": 0.49605994765487105,
+   "debut": "2024-10-25",
+   "fin": "2026-04-25",
+   "fichier": "backtest-result-2026-10-25_10-21-03.zip"
+  },
+  "test": {
+   "resultat": 3.441055265,
+   "detention": 4.512320577411135,
+   "perte_max": 0.17709254359337845,
+   "trades": 15,
+   "gagnants": 14,
+   "profit_factor": 19.99806753391498,
+   "debut": "2026-04-25",
+   "fin": "2026-10-25",
+   "fichier": "backtest-result-2026-10-25_10-21-11.zip"
+  },
+  "verdict": "écartée",
+  "raison": "pas mieux que la détention, moins de 30 trades"
+ },
+ {
+  "strategie": "FiltreTendance",
+  "parametres": "moyenne=720, marge=0.0",
+  "reglage": {
+   "resultat": 42.80006394099999,
+   "detention": 2.4711817618994956,
+   "perte_max": 22.98334756871407,
+   "trades": 484,
+   "gagnants": 64,
+   "profit_factor": 1.3575756936524888,
+   "debut": "2024-10-25",
+   "fin": "2026-04-25",
+   "fichier": "backtest-result-2026-10-25_10-21-20.zip"
+  },
+  "test": {
+   "resultat": 5.011691042000001,
+   "detention": 4.512320577411135,
+   "perte_max": 16.95399901600001,
+   "trades": 250,
+   "gagnants": 36,
+   "profit_factor": 1.2037030579855377,
+   "debut": "2026-04-25",
+   "fin": "2026-10-25",
+   "fichier": "backtest-result-2026-10-25_10-21-28.zip"
+  },
+  "verdict": "retenue",
+  "raison": ""
+ }
+]

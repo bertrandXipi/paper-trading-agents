@@ -1,0 +1,6 @@
+{
+ "action": "acheter",
+ "paire": "SOL/USDT",
+ "mise_usdt": 10,
+ "justification": "Essai de bout en bout : entrée réduite sur SOL/USDT."
+}

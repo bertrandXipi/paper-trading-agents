@@ -1,0 +1,12 @@
+{
+ "description": "Critères « gagnante » du walk-forward, fixés le 25/10/2026 avant tout résultat (trading/README.md, volet 2c), figés ici le 2026-10-26. Toute modification de ce fichier ferme le verrou réel (empreinte dans verrou_reel.py).",
+ "fige_le": "2026-10-26",
+ "criteres": {
+  "1_resultat_positif": {"champ": "resultat", "operateur": ">", "seuil": 0},
+  "2_calmar_superieur_detention": {"champ": "calmar", "operateur": ">", "seuil": "detention.calmar"},
+  "3_au_moins_6_fenetres_positives": {"champ": "fenetres_positives_recalculees", "operateur": ">=", "seuil": 6},
+  "4_bootstrap_90pct": {"champ": "proba_bootstrap", "operateur": ">=", "seuil": 0.9},
+  "5_positif_sans_3_meilleurs_trades": {"champ": "sans_top3", "operateur": ">", "seuil": 0}
+ },
+ "fenetres_attendues": 10
+}

@@ -1,0 +1,42 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "avis",
+  "mise_max_conseillee_usdt",
+  "paires_a_eviter",
+  "raisons"
+ ],
+ "properties": {
+  "avis": {
+   "type": "string",
+   "enum": [
+    "autoriser",
+    "reduire",
+    "interdire"
+   ]
+  },
+  "mise_max_conseillee_usdt": {
+   "type": "number",
+   "minimum": 0,
+   "maximum": 1000
+  },
+  "paires_a_eviter": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "string",
+    "pattern": "[A-Z0-9]{2,10}/USDT"
+   }
+  },
+  "raisons": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 5,
+   "items": {
+    "type": "string",
+    "maxLength": 300
+   }
+  }
+ }
+}

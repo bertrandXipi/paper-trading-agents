@@ -1,0 +1,26 @@
+# Données de cours, base du bot, journaux et résultats bruts : régénérables, hors Git.
+user_data/data/
+user_data/logs/
+user_data/backtest_results/
+user_data/*.sqlite*
+user_data/hyperopt_results/
+sortie/backtest_brut.txt
+sortie/download.log
+user_data/hyperopt.lock
+!sortie/comparatif_commandes.log
+# Bots supplémentaires (bots/<nom>/user_data) : base, journaux, données régénérables.
+bots/*/user_data/data/
+bots/*/user_data/logs/
+bots/*/user_data/*.sqlite*
+# État d'arrêt d'urgence (local) et fichiers temporaires.
+etat/
+*.tmp
+# Sorties des agents : débats et journaux (régénérables, peuvent être volumineux).
+sortie/agents/
+# Accord de Bertrand pour le réel : jamais versionné, jamais créé par un script.
+reel/accord_bertrand.json
+# Boîte aux lettres du bot agents (propositions déposées, applications).
+bots/*/user_data/boite/
+# Captures du contrôle navigateur (régénérées par tests/essai_navigateur.py).
+sortie/captures/
+sortie/recette.json

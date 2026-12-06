@@ -1,0 +1,16 @@
+{
+ "description": "Règles du contrôle des propositions (controle_propositions.py). Seuls les bots listés ici acceptent des propositions ; les bots de stratégie (freqtrade-fictif, cassure-regime) n'y figurent pas et ne peuvent donc pas être pilotés par les agents.",
+ "peremption_minutes": 15,
+ "avance_max_secondes": 60,
+ "perte_cumulee_max_pct": 10,
+ "bots": {
+  "agents": {
+   "config": "bots/agents/user_data/config.json",
+   "base": "bots/agents/user_data/tradesv3.dryrun.sqlite",
+   "mise_max_usdt": 12,
+   "mise_min_usdt": 6,
+   "positions_max": 4,
+   "paires": ["BTC/USDT", "ETH/USDT", "SOL/USDT", "BNB/USDT", "XRP/USDT", "ADA/USDT", "LINK/USDT", "AVAX/USDT"]
+  }
+ }
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-10-25",
+  "etoiles": {
+   "mvanhorn/last30days-skill": 65372,
+   "ZhuLinsen/daily_stock_analysis": 67025,
+   "TauricResearch/TradingAgents": 113840,
+   "Jakeschincariol/day-trader-skill": 1244,
+   "shy3130/tick-stock-panel": 6309,
+   "LosaLosSantos/aurelio-finance": 316,
+   "openbq-org/OpenBB": 74668,
+   "HKUDS/Vibe-Trading": 36605,
+   "Fincept-Corporation/FinceptTerminal": 33072,
+   "shiyu-coder/Kronos": 43664,
+   "freqtrade/freqtrade": 55907,
+   "OpenByteInc/QuantDinger": 13101,
+   "nautechsystems/nautilus_trader": 30776
+  }
+ },
+ {
+  "date": "2026-10-26",
+  "etoiles": {
+   "mvanhorn/last30days-skill": 65494,
+   "ZhuLinsen/daily_stock_analysis": 67071,
+   "TauricResearch/TradingAgents": 114952,
+   "Jakeschincariol/day-trader-skill": 1763,
+   "shy3130/tick-stock-panel": 6329,
+   "LosaLosSantos/aurelio-finance": 322,
+   "openbq-org/OpenBB": 74721,
+   "HKUDS/Vibe-Trading": 36707,
+   "Fincept-Corporation/FinceptTerminal": 33126,
+   "shiyu-coder/Kronos": 43794,
+   "freqtrade/freqtrade": 55961,
+   "OpenByteInc/QuantDinger": 13129,
+   "nautechsystems/nautilus_trader": 30857
+  }
+ },
+ {
+  "date": "2026-11-02",
+  "etoiles": {
+   "mvanhorn/last30days-skill": 66291,
+   "ZhuLinsen/daily_stock_analysis": 67417,
+   "TauricResearch/TradingAgents": 119679,
+   "Jakeschincariol/day-trader-skill": 4386,
+   "shy3130/tick-stock-panel": 6833,
+   "LosaLosSantos/aurelio-finance": 344,
+   "openbq-org/OpenBB": 75011,
+   "HKUDS/Vibe-Trading": 37405,
+   "Fincept-Corporation/FinceptTerminal": 33349,
+   "shiyu-coder/Kronos": 45594,
+   "freqtrade/freqtrade": 56303,
+   "OpenByteInc/QuantDinger": 13419,
+   "nautechsystems/nautilus_trader": 31156
+  }
+ },
+ {
+  "date": "2026-11-16",
+  "etoiles": {
+   "mvanhorn/last30days-skill": 67806,
+   "ZhuLinsen/daily_stock_analysis": 72609,
+   "TauricResearch/TradingAgents": 122763,
+   "Jakeschincariol/day-trader-skill": 8060,
+   "shy3130/tick-stock-panel": 7891,
+   "LosaLosSantos/aurelio-finance": 350,
+   "openbq-org/OpenBB": 75460,
+   "HKUDS/Vibe-Trading": 38348,
+   "Fincept-Corporation/FinceptTerminal": 33868,
+   "shiyu-coder/Kronos": 47878,
+   "freqtrade/freqtrade": 56935,
+   "OpenByteInc/QuantDinger": 13796,
+   "nautechsystems/nautilus_trader": 31568
+  }
+ },
+ {
+  "date": "2026-11-23",
+  "etoiles": {
+   "mvanhorn/last30days-skill": 72959,
+   "ZhuLinsen/daily_stock_analysis": 73772,
+   "TauricResearch/TradingAgents": 123531,
+   "Jakeschincariol/day-trader-skill": 9220,
+   "shy3130/tick-stock-panel": 8197,
+   "LosaLosSantos/aurelio-finance": 353,
+   "openbq-org/OpenBB": 75651,
+   "HKUDS/Vibe-Trading": 38715,
+   "Fincept-Corporation/FinceptTerminal": 34101,
+   "shiyu-coder/Kronos": 48098,
+   "freqtrade/freqtrade": 57175,
+   "OpenByteInc/QuantDinger": 13923,
+   "nautechsystems/nautilus_trader": 31753
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "etoiles": {
+   "mvanhorn/last30days-skill": 77706,
+   "ZhuLinsen/daily_stock_analysis": 75401,
+   "TauricResearch/TradingAgents": 124155,
+   "Jakeschincariol/day-trader-skill": 10198,
+   "shy3130/tick-stock-panel": 8439,
+   "LosaLosSantos/aurelio-finance": 339,
+   "openbq-org/OpenBB": 75899,
+   "HKUDS/Vibe-Trading": 39336,
+   "Fincept-Corporation/FinceptTerminal": 34366,
+   "shiyu-coder/Kronos": 48309,
+   "freqtrade/freqtrade": 57404,
+   "OpenByteInc/QuantDinger": 14097,
+   "nautechsystems/nautilus_trader": 31925
+  }
+ }
+]

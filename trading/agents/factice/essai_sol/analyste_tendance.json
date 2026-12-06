@@ -1,0 +1,19 @@
+{
+ "role": "analyste_tendance",
+ "synthese": "Marché en repli modéré sur 7 jours ; BTC résiste mieux qu'ETH.",
+ "par_paire": [
+  {
+   "paire": "BTC/USDT",
+   "signal": "neutre",
+   "force": 2,
+   "raison": "Sous ses moyennes 200 h et 720 h mais repli limité."
+  },
+  {
+   "paire": "ETH/USDT",
+   "signal": "baissier",
+   "force": 3,
+   "raison": "-13,8 % sur 30 jours, sous ses moyennes."
+  }
+ ],
+ "signaux_suspects": []
+}

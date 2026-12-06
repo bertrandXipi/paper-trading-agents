@@ -1,0 +1,28 @@
+{
+  "strategy_name": "FiltreTendance",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.15
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 8
+    },
+    "buy": {
+      "moyenne": 336
+    },
+    "sell": {
+      "marge": 0.0
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-10-25 11:49:06.980600+00:00"
+}

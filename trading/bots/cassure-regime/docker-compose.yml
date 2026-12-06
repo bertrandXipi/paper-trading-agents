@@ -1,0 +1,18 @@
+# 2e bot en argent fictif : CassureRegime, 50 USDT, mises comme en réel (incubation).
+# Projet compose distinct (« name ») : ne touche jamais au conteneur freqtrade-fictif.
+# Aucun port publié, aucune clé. Stratégies partagées en lecture seule.
+name: trading-cassure-regime
+services:
+  freqtrade:
+    image: freqtradeorg/freqtrade@sha256:9d67afb8eb5f4e1210f4fb067efcbd5e005bd4f1c27f6f3888b8b9fc7f9b5199
+    container_name: freqtrade-cassure-regime
+    restart: unless-stopped
+    volumes:
+      - ./user_data:/freqtrade/user_data
+      - ../../user_data/strategies:/freqtrade/user_data/strategies:ro
+    command: >
+      trade
+      --config /freqtrade/user_data/config.json
+      --strategy CassureRegime
+      --db-url sqlite:////freqtrade/user_data/tradesv3.dryrun.sqlite
+      --logfile /freqtrade/user_data/logs/freqtrade.log

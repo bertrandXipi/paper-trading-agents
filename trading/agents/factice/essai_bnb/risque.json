@@ -1,0 +1,11 @@
+{
+ "avis": "reduire",
+ "mise_max_conseillee_usdt": 10,
+ "paires_a_eviter": [
+  "ETH/USDT"
+ ],
+ "raisons": [
+  "Débat sans consensus net : mise réduite.",
+  "ETH en tendance baissière marquée."
+ ]
+}

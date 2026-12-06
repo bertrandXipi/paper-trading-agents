@@ -1,0 +1,35 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "role",
+  "refutations",
+  "concessions",
+  "maintient"
+ ],
+ "properties": {
+  "role": {
+   "type": "string",
+   "maxLength": 40
+  },
+  "refutations": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "string",
+    "maxLength": 300
+   }
+  },
+  "concessions": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "string",
+    "maxLength": 300
+   }
+  },
+  "maintient": {
+   "type": "boolean"
+  }
+ }
+}
