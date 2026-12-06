@@ -48,7 +48,7 @@ python3 -I trading/garde_fous.py                       # guardrails, exit 0 = sa
 python3 -I trading/agents/debat.py --moteur factice \
   --marche trading/tests/fixtures/marche.json --horloge 2026-10-26T08:00:00+00:00   # offline debate
 python3 -I trading/tableau/serveur.py                  # console on http://127.0.0.1:8792/
-python3 -m pytest trading/tests
+python3 -m unittest discover -s trading/tests
 ```
 
 Docker and freqtrade are needed for backtests and running bots (`trading/docker-compose.yml`).
